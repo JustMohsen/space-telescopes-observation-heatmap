@@ -1,4 +1,4 @@
-"""Streamlit web application entrypoint for the Space Telescopes Observation Heatmap."""
+"""Streamlit web application entrypoint for the Space Telescope Observation Heatmap."""
 
 from __future__ import annotations
 
@@ -309,13 +309,13 @@ def _remember_explorer_value(key: str) -> None:
 
 def main() -> None:
     st.set_page_config(
-        page_title="Space Telescopes Observation Heatmap",
+        page_title="Space Telescope Observation Heatmap",
         page_icon="🔭",
         layout="wide",
     )
     _inject_apple_ui_styles()
 
-    st.title("Space Telescopes Observation Heatmap")
+    st.title("Space Telescope Observation Heatmap")
     st.caption(
         "Interactive 3D celestial sphere and 2D all-sky heatmaps of where space observatories "
         "have pointed across their mission lifetimes (1978–2026)."

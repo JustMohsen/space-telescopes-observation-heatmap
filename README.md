@@ -1,4 +1,4 @@
-# Space Telescopes Observation Heatmap
+# Space Telescope Observation Heatmap
 
 Explore where ten space observatories have pointed across a catalog spanning 1978–2026, through an interactive celestial globe, all-sky maps, and an observation explorer.
 

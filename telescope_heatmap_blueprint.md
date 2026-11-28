@@ -1,4 +1,4 @@
-# Space Telescopes Observation Heatmap — Project Blueprint & Plan
+# Space Telescope Observation Heatmap — Project Blueprint & Plan
 
 > Consolidated from the initial design conversation, architectural refinements, and early data-exploration findings. This document records the original blueprint and implementation history; parts predate the current memory optimizations and newer features. For current development guidance, start with [AGENTS.md](./AGENTS.md), [README.md](./README.md), and the [performance notes](./docs/performance.md), then check the relevant implementation and tests.
 
@@ -51,7 +51,7 @@ Instead of downloading terabytes of raw astronomical imagery, the project querie
 ## 3. Repository & Folder Structure
 
 ```text
-Space Telescopes Observation Heatmap/
+Space Telescope Observation Heatmap/
 ├── .git/                           # Git version control
 ├── .gitignore                      # Ignores .venv/, data/*.parquet, *.pdf, __pycache__
 ├── .python-version                 # Pins Python 3.12 for uv

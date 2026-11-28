@@ -115,7 +115,7 @@ def print_summary(result) -> None:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Run the Space Telescopes Observation Heatmap ETL pipeline.")
+    parser = argparse.ArgumentParser(description="Run the Space Telescope Observation Heatmap ETL pipeline.")
     parser.add_argument(
         "--missions",
         nargs="+",
